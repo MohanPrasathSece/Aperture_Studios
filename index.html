@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aperture Studios</title>
+    <meta name="description" content="A new musician website" />
+
+    <!-- Runtime config injection point - replaced by deployment script -->
+    <script data-musicpromo-config="template">
+      window.MUSICPROMO_CONFIG = {
+        version: 1,
+        siteId: 'injected-by-deployment',
+        apiUrl: 'https://music-promo-api-staging.fly.dev'
+      };
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
