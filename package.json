@@ -21,6 +21,7 @@
   },
   "homepage": "https://github.com/MohanPrasathSece/Aperture_Studios#readme",
   "dependencies": {
+    "@preact/preset-vite": "^2.8.0",
     "@vitejs/plugin-react": "^5.1.2",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
