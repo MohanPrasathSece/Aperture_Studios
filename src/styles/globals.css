@@ -1,16 +1,12 @@
 @import "tailwindcss";
-
-/* Scan these files for class names */
-@source "../**/*.tsx";
-@source "../index.html";
-
-/* Core Component Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
 @import '@yoamigo/template-base/core/styles/ya-text.css';
 @import '@yoamigo/template-base/core/styles/ya-image.css';
 @import '@yoamigo/template-base/core/styles/ya-link.css';
 
-/* Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+/* Scan these files for class names */
+@source "../**/*.tsx";
+@source "../index.html";
 
 /* Theme customizations - Luxury Black & White */
 @theme {
